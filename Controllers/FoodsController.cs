@@ -43,15 +43,27 @@ namespace GrowViet.Controllers
             });
         }
 
+        private const string DefaultFoodImageUrl =
+            "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80";
+
         [HttpPost]
         [Authorize(Roles = "Admin,Manager")]
         public async Task<IActionResult> CreateFood(CreateFoodDto dto)
         {
-            var f = new Food {
-                CategoryId = dto.CategoryId, Name = dto.Name, Price = dto.Price,
-                Calories = dto.Calories, IsAvailable = dto.IsAvailable, ImageUrl = dto.ImageUrl,
-                Description = dto.Description, Protein = dto.Protein, Carbs = dto.Carbs,
-                Fat = dto.Fat, Ingredients = dto.Ingredients, Allergens = dto.Allergens
+            var f = new Food
+            {
+                CategoryId = dto.CategoryId,
+                Name = dto.Name.Trim(),
+                Price = dto.Price,
+                Calories = dto.Calories,
+                IsAvailable = dto.IsAvailable,
+                ImageUrl = string.IsNullOrWhiteSpace(dto.ImageUrl) ? DefaultFoodImageUrl : dto.ImageUrl.Trim(),
+                Description = string.IsNullOrWhiteSpace(dto.Description) ? "Món ăn EatClean dinh dưỡng NutriBite" : dto.Description.Trim(),
+                Protein = dto.Protein,
+                Carbs = dto.Carbs,
+                Fat = dto.Fat,
+                Ingredients = string.IsNullOrWhiteSpace(dto.Ingredients) ? "Nguyên liệu tươi sạch, chuẩn EatClean" : dto.Ingredients.Trim(),
+                Allergens = string.IsNullOrWhiteSpace(dto.Allergens) ? "Không có" : dto.Allergens.Trim()
             };
             _context.Foods.Add(f);
             await _context.SaveChangesAsync();
@@ -64,10 +76,18 @@ namespace GrowViet.Controllers
         {
             var f = await _context.Foods.FindAsync(id);
             if (f == null) return NotFound();
-            f.CategoryId = dto.CategoryId; f.Name = dto.Name; f.Price = dto.Price;
-            f.Calories = dto.Calories; f.IsAvailable = dto.IsAvailable; f.ImageUrl = dto.ImageUrl;
-            f.Description = dto.Description; f.Protein = dto.Protein; f.Carbs = dto.Carbs;
-            f.Fat = dto.Fat; f.Ingredients = dto.Ingredients; f.Allergens = dto.Allergens;
+            f.CategoryId = dto.CategoryId;
+            f.Name = dto.Name.Trim();
+            f.Price = dto.Price;
+            f.Calories = dto.Calories;
+            f.IsAvailable = dto.IsAvailable;
+            f.ImageUrl = string.IsNullOrWhiteSpace(dto.ImageUrl) ? DefaultFoodImageUrl : dto.ImageUrl.Trim();
+            f.Description = string.IsNullOrWhiteSpace(dto.Description) ? "Món ăn EatClean dinh dưỡng NutriBite" : dto.Description.Trim();
+            f.Protein = dto.Protein;
+            f.Carbs = dto.Carbs;
+            f.Fat = dto.Fat;
+            if (!string.IsNullOrWhiteSpace(dto.Ingredients)) f.Ingredients = dto.Ingredients.Trim();
+            if (!string.IsNullOrWhiteSpace(dto.Allergens)) f.Allergens = dto.Allergens.Trim();
             f.UpdatedAt = DateTime.UtcNow;
             await _context.SaveChangesAsync();
             return NoContent();

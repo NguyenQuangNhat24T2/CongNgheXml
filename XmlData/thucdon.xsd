@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- Root element: Danh sách thực đơn NutriBite -->
+  <xs:element name="ThucDonNutriBite">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="MonAn" type="MonAnType" minOccurs="1" maxOccurs="unbounded" />
+      </xs:sequence>
+      <xs:attribute name="NgayXuat" type="xs:string" use="optional" />
+      <xs:attribute name="TongSoMon" type="xs:integer" use="optional" />
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Kiểu dữ liệu cho từng món ăn -->
+  <xs:complexType name="MonAnType">
+    <xs:sequence>
+      <!-- Mã món: optional hoặc >= 0 khi nhập mới -->
+      <xs:element name="MaMon" minOccurs="0">
+        <xs:simpleType>
+          <xs:restriction base="xs:integer">
+            <xs:minInclusive value="0" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Tên món: bắt buộc, tối thiểu 2 ký tự -->
+      <xs:element name="TenMon">
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:minLength value="2" />
+            <xs:maxLength value="200" />
+            <xs:whiteSpace value="collapse" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Danh mục: chỉ chấp nhận các danh mục hợp lệ của NutriBite -->
+      <xs:element name="DanhMuc">
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="Tăng cân" />
+            <xs:enumeration value="Giảm cân" />
+            <xs:enumeration value="Tăng cơ" />
+            <xs:enumeration value="Duy trì cân nặng" />
+            <xs:enumeration value="Ăn cân bằng" />
+            <xs:enumeration value="Healthy" />
+            <xs:enumeration value="Eat Clean" />
+            <xs:enumeration value="Bữa sáng" />
+            <xs:enumeration value="Bữa trưa" />
+            <xs:enumeration value="Bữa tối" />
+            <xs:enumeration value="Đồ ăn nhẹ" />
+            <xs:enumeration value="Đồ uống dinh dưỡng" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Giá bán: bắt buộc > 0 -->
+      <xs:element name="GiaBan">
+        <xs:simpleType>
+          <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Calories: từ 10 đến 3000 kcal -->
+      <xs:element name="Calories">
+        <xs:simpleType>
+          <xs:restriction base="xs:integer">
+            <xs:minInclusive value="10" />
+            <xs:maxInclusive value="3000" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Protein (g): >= 0 -->
+      <xs:element name="Protein">
+        <xs:simpleType>
+          <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Carbs (g): >= 0 -->
+      <xs:element name="Carbs">
+        <xs:simpleType>
+          <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Fat (g): >= 0 -->
+      <xs:element name="Fat">
+        <xs:simpleType>
+          <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0" />
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+
+      <!-- Mô tả: optional -->
+      <xs:element name="MoTa" type="xs:string" minOccurs="0" />
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>

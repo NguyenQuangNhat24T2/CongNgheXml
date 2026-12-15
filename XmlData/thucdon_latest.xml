@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThucDonNutriBite NgayXuat="2026-12-15 22:36:35" TongSoMon="50">
+  <MonAn>
+    <MaMon>7</MaMon>
+    <TenMon>Ức gà áp chảo</TenMon>
+    <DanhMuc>Bữa sáng</DanhMuc>
+    <GiaBan>50000</GiaBan>
+    <Calories>165</Calories>
+    <Protein>31</Protein>
+    <Carbs>0</Carbs>
+    <Fat>3.6</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>8</MaMon>
+    <TenMon>Cơm gạo lứt ức gà</TenMon>
+    <DanhMuc>Bữa trưa</DanhMuc>
+    <GiaBan>65000</GiaBan>
+    <Calories>350</Calories>
+    <Protein>35</Protein>
+    <Carbs>45</Carbs>
+    <Fat>5</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>9</MaMon>
+    <TenMon>Cơm gạo lứt bò áp chảo</TenMon>
+    <DanhMuc>Bữa tối</DanhMuc>
+    <GiaBan>75000</GiaBan>
+    <Calories>400</Calories>
+    <Protein>30</Protein>
+    <Carbs>45</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>10</MaMon>
+    <TenMon>Cá hồi rau củ</TenMon>
+    <DanhMuc>Đồ ăn nhẹ</DanhMuc>
+    <GiaBan>90000</GiaBan>
+    <Calories>380</Calories>
+    <Protein>25</Protein>
+    <Carbs>20</Carbs>
+    <Fat>22</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>11</MaMon>
+    <TenMon>Salad ức gà</TenMon>
+    <DanhMuc>Đồ uống dinh dưỡng</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>250</Calories>
+    <Protein>28</Protein>
+    <Carbs>10</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>12</MaMon>
+    <TenMon>Salad cá ngừ</TenMon>
+    <DanhMuc>Tăng cân</DanhMuc>
+    <GiaBan>60000</GiaBan>
+    <Calories>280</Calories>
+    <Protein>25</Protein>
+    <Carbs>12</Carbs>
+    <Fat>15</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>13</MaMon>
+    <TenMon>Salad trứng</TenMon>
+    <DanhMuc>Giảm cân</DanhMuc>
+    <GiaBan>45000</GiaBan>
+    <Calories>220</Calories>
+    <Protein>15</Protein>
+    <Carbs>10</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>14</MaMon>
+    <TenMon>Trứng và bánh mì nguyên cám</TenMon>
+    <DanhMuc>Tăng cơ</DanhMuc>
+    <GiaBan>40000</GiaBan>
+    <Calories>300</Calories>
+    <Protein>18</Protein>
+    <Carbs>35</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>15</MaMon>
+    <TenMon>Yến mạch trái cây</TenMon>
+    <DanhMuc>Duy trì cân nặng</DanhMuc>
+    <GiaBan>45000</GiaBan>
+    <Calories>250</Calories>
+    <Protein>8</Protein>
+    <Carbs>45</Carbs>
+    <Fat>4</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>16</MaMon>
+    <TenMon>Yến mạch chuối</TenMon>
+    <DanhMuc>Ăn cân bằng</DanhMuc>
+    <GiaBan>40000</GiaBan>
+    <Calories>260</Calories>
+    <Protein>8</Protein>
+    <Carbs>50</Carbs>
+    <Fat>4</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>17</MaMon>
+    <TenMon>Granola sữa chua</TenMon>
+    <DanhMuc>Healthy</DanhMuc>
+    <GiaBan>50000</GiaBan>
+    <Calories>320</Calories>
+    <Protein>12</Protein>
+    <Carbs>40</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>18</MaMon>
+    <TenMon>Sữa chua Hy Lạp trái cây</TenMon>
+    <DanhMuc>Eat Clean</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>200</Calories>
+    <Protein>15</Protein>
+    <Carbs>25</Carbs>
+    <Fat>5</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>19</MaMon>
+    <TenMon>Cơm gà Healthy</TenMon>
+    <DanhMuc>Bữa sáng</DanhMuc>
+    <GiaBan>60000</GiaBan>
+    <Calories>450</Calories>
+    <Protein>35</Protein>
+    <Carbs>50</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>20</MaMon>
+    <TenMon>Cơm bò rau củ</TenMon>
+    <DanhMuc>Bữa trưa</DanhMuc>
+    <GiaBan>75000</GiaBan>
+    <Calories>480</Calories>
+    <Protein>32</Protein>
+    <Carbs>50</Carbs>
+    <Fat>15</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>21</MaMon>
+    <TenMon>Bò lúc lắc rau củ</TenMon>
+    <DanhMuc>Bữa tối</DanhMuc>
+    <GiaBan>80000</GiaBan>
+    <Calories>420</Calories>
+    <Protein>28</Protein>
+    <Carbs>20</Carbs>
+    <Fat>25</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>22</MaMon>
+    <TenMon>Bò áp chảo khoai lang</TenMon>
+    <DanhMuc>Đồ ăn nhẹ</DanhMuc>
+    <GiaBan>85000</GiaBan>
+    <Calories>450</Calories>
+    <Protein>30</Protein>
+    <Carbs>40</Carbs>
+    <Fat>18</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>23</MaMon>
+    <TenMon>Gà nướng khoai lang</TenMon>
+    <DanhMuc>Đồ uống dinh dưỡng</DanhMuc>
+    <GiaBan>70000</GiaBan>
+    <Calories>380</Calories>
+    <Protein>35</Protein>
+    <Carbs>40</Carbs>
+    <Fat>8</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>24</MaMon>
+    <TenMon>Gà sốt tiêu đen</TenMon>
+    <DanhMuc>Tăng cân</DanhMuc>
+    <GiaBan>65000</GiaBan>
+    <Calories>350</Calories>
+    <Protein>30</Protein>
+    <Carbs>25</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>25</MaMon>
+    <TenMon>Gà sốt chanh</TenMon>
+    <DanhMuc>Giảm cân</DanhMuc>
+    <GiaBan>65000</GiaBan>
+    <Calories>340</Calories>
+    <Protein>30</Protein>
+    <Carbs>20</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>26</MaMon>
+    <TenMon>Gà áp chảo rau củ</TenMon>
+    <DanhMuc>Tăng cơ</DanhMuc>
+    <GiaBan>60000</GiaBan>
+    <Calories>300</Calories>
+    <Protein>32</Protein>
+    <Carbs>15</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>27</MaMon>
+    <TenMon>Cá hồi sốt chanh</TenMon>
+    <DanhMuc>Duy trì cân nặng</DanhMuc>
+    <GiaBan>95000</GiaBan>
+    <Calories>360</Calories>
+    <Protein>26</Protein>
+    <Carbs>10</Carbs>
+    <Fat>22</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>28</MaMon>
+    <TenMon>Cá hồi áp chảo</TenMon>
+    <DanhMuc>Ăn cân bằng</DanhMuc>
+    <GiaBan>90000</GiaBan>
+    <Calories>350</Calories>
+    <Protein>25</Protein>
+    <Carbs>5</Carbs>
+    <Fat>23</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>29</MaMon>
+    <TenMon>Cá thu nướng</TenMon>
+    <DanhMuc>Healthy</DanhMuc>
+    <GiaBan>75000</GiaBan>
+    <Calories>320</Calories>
+    <Protein>28</Protein>
+    <Carbs>5</Carbs>
+    <Fat>15</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>30</MaMon>
+    <TenMon>Cá basa áp chảo</TenMon>
+    <DanhMuc>Eat Clean</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>280</Calories>
+    <Protein>20</Protein>
+    <Carbs>5</Carbs>
+    <Fat>18</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>31</MaMon>
+    <TenMon>Cá ngừ áp chảo</TenMon>
+    <DanhMuc>Bữa sáng</DanhMuc>
+    <GiaBan>85000</GiaBan>
+    <Calories>310</Calories>
+    <Protein>29</Protein>
+    <Carbs>5</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>32</MaMon>
+    <TenMon>Tôm rau củ</TenMon>
+    <DanhMuc>Bữa trưa</DanhMuc>
+    <GiaBan>70000</GiaBan>
+    <Calories>220</Calories>
+    <Protein>25</Protein>
+    <Carbs>15</Carbs>
+    <Fat>5</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>33</MaMon>
+    <TenMon>Tôm áp chảo</TenMon>
+    <DanhMuc>Bữa tối</DanhMuc>
+    <GiaBan>75000</GiaBan>
+    <Calories>240</Calories>
+    <Protein>28</Protein>
+    <Carbs>5</Carbs>
+    <Fat>8</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>34</MaMon>
+    <TenMon>Pasta ức gà</TenMon>
+    <DanhMuc>Đồ ăn nhẹ</DanhMuc>
+    <GiaBan>65000</GiaBan>
+    <Calories>450</Calories>
+    <Protein>30</Protein>
+    <Carbs>55</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>35</MaMon>
+    <TenMon>Pasta cá ngừ</TenMon>
+    <DanhMuc>Đồ uống dinh dưỡng</DanhMuc>
+    <GiaBan>70000</GiaBan>
+    <Calories>460</Calories>
+    <Protein>28</Protein>
+    <Carbs>55</Carbs>
+    <Fat>14</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>36</MaMon>
+    <TenMon>Pasta bò</TenMon>
+    <DanhMuc>Tăng cân</DanhMuc>
+    <GiaBan>80000</GiaBan>
+    <Calories>500</Calories>
+    <Protein>32</Protein>
+    <Carbs>55</Carbs>
+    <Fat>18</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>37</MaMon>
+    <TenMon>Bún thịt nướng Healthy</TenMon>
+    <DanhMuc>Giảm cân</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>400</Calories>
+    <Protein>25</Protein>
+    <Carbs>50</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>38</MaMon>
+    <TenMon>Bún gà rau củ</TenMon>
+    <DanhMuc>Tăng cơ</DanhMuc>
+    <GiaBan>50000</GiaBan>
+    <Calories>350</Calories>
+    <Protein>28</Protein>
+    <Carbs>45</Carbs>
+    <Fat>8</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>39</MaMon>
+    <TenMon>Phở gà Healthy</TenMon>
+    <DanhMuc>Duy trì cân nặng</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>380</Calories>
+    <Protein>30</Protein>
+    <Carbs>50</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>40</MaMon>
+    <TenMon>Miến gà</TenMon>
+    <DanhMuc>Ăn cân bằng</DanhMuc>
+    <GiaBan>50000</GiaBan>
+    <Calories>320</Calories>
+    <Protein>25</Protein>
+    <Carbs>40</Carbs>
+    <Fat>8</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>41</MaMon>
+    <TenMon>Cơm cá thu</TenMon>
+    <DanhMuc>Healthy</DanhMuc>
+    <GiaBan>70000</GiaBan>
+    <Calories>450</Calories>
+    <Protein>28</Protein>
+    <Carbs>50</Carbs>
+    <Fat>15</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>42</MaMon>
+    <TenMon>Cơm tôm rau củ</TenMon>
+    <DanhMuc>Eat Clean</DanhMuc>
+    <GiaBan>75000</GiaBan>
+    <Calories>420</Calories>
+    <Protein>25</Protein>
+    <Carbs>50</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>43</MaMon>
+    <TenMon>Khoai lang + trứng</TenMon>
+    <DanhMuc>Bữa sáng</DanhMuc>
+    <GiaBan>35000</GiaBan>
+    <Calories>250</Calories>
+    <Protein>12</Protein>
+    <Carbs>35</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>44</MaMon>
+    <TenMon>Sandwich gà Healthy</TenMon>
+    <DanhMuc>Bữa trưa</DanhMuc>
+    <GiaBan>45000</GiaBan>
+    <Calories>350</Calories>
+    <Protein>25</Protein>
+    <Carbs>40</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>45</MaMon>
+    <TenMon>Sandwich cá ngừ</TenMon>
+    <DanhMuc>Bữa tối</DanhMuc>
+    <GiaBan>50000</GiaBan>
+    <Calories>360</Calories>
+    <Protein>22</Protein>
+    <Carbs>40</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>46</MaMon>
+    <TenMon>Wrap ức gà</TenMon>
+    <DanhMuc>Đồ ăn nhẹ</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>320</Calories>
+    <Protein>28</Protein>
+    <Carbs>30</Carbs>
+    <Fat>10</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>47</MaMon>
+    <TenMon>Protein Bowl</TenMon>
+    <DanhMuc>Đồ uống dinh dưỡng</DanhMuc>
+    <GiaBan>85000</GiaBan>
+    <Calories>550</Calories>
+    <Protein>45</Protein>
+    <Carbs>50</Carbs>
+    <Fat>15</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>48</MaMon>
+    <TenMon>Healthy Chicken Bowl</TenMon>
+    <DanhMuc>Tăng cân</DanhMuc>
+    <GiaBan>75000</GiaBan>
+    <Calories>450</Calories>
+    <Protein>35</Protein>
+    <Carbs>45</Carbs>
+    <Fat>12</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>49</MaMon>
+    <TenMon>Beef Nutrition Bowl</TenMon>
+    <DanhMuc>Giảm cân</DanhMuc>
+    <GiaBan>90000</GiaBan>
+    <Calories>520</Calories>
+    <Protein>38</Protein>
+    <Carbs>50</Carbs>
+    <Fat>18</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>50</MaMon>
+    <TenMon>Salmon Nutrition Bowl</TenMon>
+    <DanhMuc>Tăng cơ</DanhMuc>
+    <GiaBan>95000</GiaBan>
+    <Calories>480</Calories>
+    <Protein>32</Protein>
+    <Carbs>40</Carbs>
+    <Fat>22</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>51</MaMon>
+    <TenMon>Fruit Yogurt Bowl</TenMon>
+    <DanhMuc>Duy trì cân nặng</DanhMuc>
+    <GiaBan>60000</GiaBan>
+    <Calories>250</Calories>
+    <Protein>12</Protein>
+    <Carbs>40</Carbs>
+    <Fat>5</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>52</MaMon>
+    <TenMon>Overnight Oats</TenMon>
+    <DanhMuc>Ăn cân bằng</DanhMuc>
+    <GiaBan>55000</GiaBan>
+    <Calories>300</Calories>
+    <Protein>10</Protein>
+    <Carbs>50</Carbs>
+    <Fat>6</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>53</MaMon>
+    <TenMon>Sinh tố chuối</TenMon>
+    <DanhMuc>Healthy</DanhMuc>
+    <GiaBan>35000</GiaBan>
+    <Calories>200</Calories>
+    <Protein>5</Protein>
+    <Carbs>45</Carbs>
+    <Fat>2</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>54</MaMon>
+    <TenMon>Sinh tố dâu</TenMon>
+    <DanhMuc>Eat Clean</DanhMuc>
+    <GiaBan>40000</GiaBan>
+    <Calories>180</Calories>
+    <Protein>4</Protein>
+    <Carbs>40</Carbs>
+    <Fat>2</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>55</MaMon>
+    <TenMon>Sinh tố bơ</TenMon>
+    <DanhMuc>Bữa sáng</DanhMuc>
+    <GiaBan>45000</GiaBan>
+    <Calories>300</Calories>
+    <Protein>4</Protein>
+    <Carbs>20</Carbs>
+    <Fat>22</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+  <MonAn>
+    <MaMon>56</MaMon>
+    <TenMon>Nước ép trái cây</TenMon>
+    <DanhMuc>Tăng cơ</DanhMuc>
+    <GiaBan>35000</GiaBan>
+    <Calories>120</Calories>
+    <Protein>1</Protein>
+    <Carbs>30</Carbs>
+    <Fat>0</Fat>
+    <MoTa>Món ăn dinh dưỡng cao cấp</MoTa>
+  </MonAn>
+</ThucDonNutriBite>
