@@ -145,6 +145,16 @@ function initNutritionCalculator() {
         const protein = Math.round(weight * 2.0); // 2g per kg
         const fat = Math.round((targetCalories * 0.25) / 9);
         const carbs = Math.round((targetCalories - (protein * 4 + fat * 9)) / 4);
+        const maxMealCalories = Math.min(850, Math.max(300, Math.round(targetCalories / 3)));
+
+        window.lastNutritionCalculation = {
+            targetCalories,
+            protein,
+            carbs,
+            fat,
+            maxMealCalories,
+            goal
+        };
 
         // Display Result Box
         const resultBox = document.getElementById('calc-result-box');
@@ -159,7 +169,7 @@ function initNutritionCalculator() {
         }
 
         // Apply calorie filter if slider exists
-        maxCalories = Math.min(850, Math.max(300, Math.round(targetCalories / 3)));
+        maxCalories = maxMealCalories;
         const slider = document.getElementById('cal-range-slider');
         const sliderLabel = document.getElementById('cal-range-label');
         if (slider && sliderLabel) {
@@ -177,12 +187,22 @@ function initNutritionCalculator() {
 
 // Function to handle "Áp dụng vào thực đơn & Chọn món" button
 function applyCalcAndScroll() {
-    const targetSection = document.getElementById('signature-dishes') || document.querySelector('.nb-signature-section');
-    if (targetSection) {
-        targetSection.scrollIntoView({ behavior: 'smooth' });
-    } else {
-        window.location.href = 'menu.html';
+    const calculation = window.lastNutritionCalculation;
+    if (!calculation) {
+        document.getElementById('nutrition-calc-form')?.requestSubmit();
+        return;
     }
+
+    const params = new URLSearchParams({
+        calories: calculation.targetCalories,
+        protein: calculation.protein,
+        carbs: calculation.carbs,
+        fat: calculation.fat,
+        maxMealCalories: calculation.maxMealCalories,
+        goal: calculation.goal
+    });
+
+    window.location.href = `recommendations.html?${params.toString()}`;
 }
 
 /* ==========================================================================
