@@ -319,6 +319,197 @@ $files = @{
 </html>
 "@;
 
+    "recommendations.html" = @"
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&oacute;n &#259;n ph&ugrave; h&#7907;p - NutriBite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nutribite-home.css?v=4.0">
+    <style>
+        .recommendation-page { position: relative; overflow: hidden; padding: 5rem 0 7rem; }
+        .recommendation-page::before, .recommendation-page::after { content: ''; position: absolute; border-radius: 999px; filter: blur(2px); pointer-events: none; }
+        .recommendation-page::before { width: 360px; height: 360px; top: 40px; left: -180px; background: rgba(52, 211, 153, 0.14); }
+        .recommendation-page::after { width: 300px; height: 300px; top: 420px; right: -120px; background: rgba(249, 115, 22, 0.1); }
+        .recommendation-hero { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 2.5rem; }
+        .recommendation-kicker { display: inline-flex; align-items: center; gap: 0.5rem; color: #047857; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+        .recommendation-hero h1 { margin: 0.65rem 0 0.75rem; color: var(--nb-dark); font-size: clamp(2.2rem, 5vw, 4.2rem); line-height: 1.05; letter-spacing: -0.06em; }
+        .recommendation-hero p { max-width: 650px; margin: 0; color: var(--nb-muted); font-size: 1.05rem; }
+        .recommendation-back { white-space: nowrap; text-decoration: none; }
+        .recommendation-summary { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden; margin-bottom: 3rem; border: 1px solid rgba(226, 232, 240, 0.9); border-radius: 24px; background: rgba(255,255,255,0.82); box-shadow: var(--nb-shadow-md); backdrop-filter: blur(14px); }
+        .recommendation-stat { padding: 1.25rem 1.5rem; background: rgba(255,255,255,0.72); }
+        .recommendation-stat small { display: block; margin-bottom: 0.35rem; color: var(--nb-muted); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; }
+        .recommendation-stat strong { display: block; color: var(--nb-dark); font-size: 1.25rem; }
+        .recommendation-stat span { color: var(--nb-muted); font-size: 0.86rem; }
+        .recommendation-heading { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+        .recommendation-heading h2 { margin: 0; color: var(--nb-dark); font-size: 1.65rem; letter-spacing: -0.03em; }
+        .recommendation-heading span { color: var(--nb-muted); font-size: 0.9rem; }
+        .recommendation-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.25rem; }
+        .recommendation-card { overflow: hidden; border: 1px solid rgba(226, 232, 240, 0.9); border-radius: 22px; background: rgba(255,255,255,0.92); box-shadow: var(--nb-shadow-sm); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .recommendation-card:hover { transform: translateY(-6px); box-shadow: var(--nb-shadow-lg); }
+        .recommendation-card-image { position: relative; height: 205px; overflow: hidden; background: #d1fae5; }
+        .recommendation-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
+        .recommendation-card:hover .recommendation-card-image img { transform: scale(1.06); }
+        .recommendation-card-image span { position: absolute; left: 0.9rem; bottom: 0.9rem; padding: 0.35rem 0.65rem; border-radius: 999px; background: rgba(15, 23, 42, 0.78); color: #fff; font-size: 0.75rem; font-weight: 750; }
+        .recommendation-card-body { padding: 1.2rem; }
+        .recommendation-card-category { color: #059669; font-size: 0.72rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+        .recommendation-card h3 { margin: 0.35rem 0 0.9rem; color: var(--nb-dark); font-size: 1.15rem; }
+        .recommendation-card .nutrition { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.35rem; padding: 0.75rem 0; border-top: 1px solid var(--nb-border); border-bottom: 1px solid var(--nb-border); color: var(--nb-muted); font-size: 0.7rem; text-align: center; }
+        .recommendation-card .nutrition b { display: block; color: var(--nb-dark); font-size: 0.9rem; }
+        .recommendation-card-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 1rem; }
+        .recommendation-card .price { color: #ea580c; font-size: 1.05rem; font-weight: 850; }
+        .recommendation-card-actions { display: flex; gap: 0.45rem; }
+        .recommendation-card-actions a, .recommendation-card-actions button { padding: 0.55rem 0.75rem; border-radius: 10px; font-size: 0.78rem; }
+        .empty-state { position: relative; z-index: 1; padding: 4rem 1rem; border: 1px dashed #cbd5e1; border-radius: 22px; color: var(--nb-muted); text-align: center; }
+        @media (max-width: 760px) {
+            .recommendation-page { padding-top: 3rem; }
+            .recommendation-hero { display: block; }
+            .recommendation-back { display: inline-flex; margin-top: 1.25rem; }
+            .recommendation-summary { grid-template-columns: repeat(2, 1fr); }
+            .recommendation-stat { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="nb-navbar" id="nb-navbar">
+        <div class="nb-navbar-container">
+            <a href="index.html" class="nb-logo" aria-label="NutriBite Home">
+                <div class="nb-logo-badge"><i class="fa-solid fa-utensils"></i></div>
+                <div class="nb-logo-text"><span class="nutri">Nutri</span><span class="bite">Bite</span><span class="dot">.</span></div>
+            </a>
+            <nav class="nb-nav-center">
+                <ul class="nb-nav-menu">
+                    <li><a href="index.html" class="nb-nav-link">Trang ch&#7911;</a></li>
+                    <li><a href="menu.html" class="nb-nav-link active">Th&#7921;c &#273;&#417;n</a></li>
+                    <li><a href="meal-plans.html" class="nb-nav-link">G&oacute;i &#259;n</a></li>
+                    <li><a href="index.html#nutrition-news" class="nb-nav-link">G&oacute;c dinh d&#432;&#7905;ng</a></li>
+                </ul>
+            </nav>
+            <div class="nb-nav-actions">
+                <div class="nb-auth-group" id="auth-buttons"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="recommendation-page">
+        <div class="nb-container">
+            <div class="recommendation-hero">
+                <div>
+                    <div class="recommendation-kicker"><i class="fa-solid fa-wand-magic-sparkles"></i> C&aacute; nh&acirc;n h&oacute;a theo macro</div>
+                    <h1>M&oacute;n &#259;n <span class="nb-text-gradient">d&agrave;nh cho b&#7841;n.</span></h1>
+                    <p>D&#7921;a tr&ecirc;n nhu c&#7847;u n&#259;ng l&#432;&#7907;ng v&agrave; m&#7909;c ti&ecirc;u c&#7911;a b&#7841;n, &#273;&acirc;y l&agrave; nh&#7919;ng l&#7921;a ch&#7885;n ph&ugrave; h&#7907;p nh&#7845;t &#273;&#7875; b&#7855;t &#273;&#7847;u.</p>
+                </div>
+                <a href="index.html#nutrition-calculator" class="nb-btn-ghost recommendation-back"><i class="fa-solid fa-arrow-left"></i> T&iacute;nh l&#7841;i</a>
+            </div>
+            <div id="summary" class="recommendation-summary"></div>
+            <div class="recommendation-heading">
+                <h2>G&#7907;i &yacute; h&ocirc;m nay</h2>
+                <span id="recommendation-count"></span>
+            </div>
+            <div id="recommendation-grid" class="recommendation-grid"></div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script>
+        const goalLabels = {
+            'giam-mo': 'Gi&#7843;m m&#7905; & th&acirc;m h&#7909;t calo',
+            'eat-clean': 'Gi&#7919; d&aacute;ng & Eat Clean',
+            'tang-co': 'T&#259;ng c&#417; s&#259;n ch&#7855;c'
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const targetCalories = Number(params.get('calories')) || 2000;
+        const protein = Number(params.get('protein')) || 0;
+        const carbs = Number(params.get('carbs')) || 0;
+        const fat = Number(params.get('fat')) || 0;
+        const maxMealCalories = Number(params.get('maxMealCalories')) || Math.round(targetCalories / 3);
+        const goal = params.get('goal') || 'eat-clean';
+
+        function renderRecommendations(foods) {
+            const grid = document.getElementById('recommendation-grid');
+            const goalText = goalLabels[goal] || goalLabels['eat-clean'];
+            const normalizeText = value => String(value || '')
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .toLowerCase();
+            const categoryTerms = {
+                'giam-mo': ['giam can', 'giam mo'],
+                'tang-co': ['tang co'],
+                'eat-clean': ['eat clean']
+            }[goal] || [];
+
+            const matches = (foods || []).filter(food => {
+                const calories = Number(food.calories) || 0;
+                const category = normalizeText(food.categoryName);
+                const matchesGoal = !categoryTerms.length ||
+                    categoryTerms.some(term => category.includes(term));
+                return calories > 0 && calories <= maxMealCalories && matchesGoal;
+            });
+
+            const fallbackMatches = (foods || []).filter(food =>
+                (Number(food.calories) || 0) > 0 &&
+                (Number(food.calories) || 0) <= maxMealCalories
+            );
+            const recommendations = matches.length > 0 ? matches : fallbackMatches;
+
+            document.getElementById('summary').innerHTML =
+                '<div class="recommendation-stat"><small>M&#7909;c ti&ecirc;u</small><strong>' + goalText + '</strong><span>H&#432;&#7899;ng &#273;i dinh d&#432;&#7905;ng</span></div>' +
+                '<div class="recommendation-stat"><small>Nhu c&#7847;u m&#7895;i ng&agrave;y</small><strong>' + targetCalories.toLocaleString() + ' Kcal</strong><span>N&#259;ng l&#432;&#7907;ng khuy&#7871;n ngh&#7883;</span></div>' +
+                '<div class="recommendation-stat"><small>Gi&#7899;i h&#7841;n m&#7895;i m&oacute;n</small><strong>' + maxMealCalories + ' Kcal</strong><span>&#272;&#7875; d&#7877; d&agrave;ng ph&#7889;i h&#7907;p</span></div>' +
+                '<div class="recommendation-stat"><small>Macro m&#7909;c ti&ecirc;u</small><strong>' + protein + 'g &#272;&#7841;m</strong><span>' + carbs + 'g Carb &bull; ' + fat + 'g B&eacute;o</span></div>';
+            document.getElementById('recommendation-count').innerHTML =
+                recommendations.length + ' m&oacute;n ph&ugrave; h&#7907;p';
+
+            if (recommendations.length === 0) {
+                grid.innerHTML = '<div class="empty-state">Ch&#432;a c&oacute; m&oacute;n n&agrave;o trong m&#7913;c ' + maxMealCalories +
+                    ' Kcal. <a href="menu.html">Xem to&agrave;n b&#7897; th&#7921;c &#273;&#417;n</a></div>';
+                return;
+            }
+
+            grid.innerHTML = recommendations.map(food => {
+                const image = food.imageUrl ||
+                    'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=60';
+                return '<article class="recommendation-card">' +
+                    '<div class="recommendation-card-image"><img src="' + image + '" alt="' + food.name + '">' +
+                    '<span><i class="fa-solid fa-fire"></i> ' + (food.calories || 0) + ' Kcal</span></div>' +
+                    '<div class="recommendation-card-body">' +
+                    '<div class="recommendation-card-category">' + (food.categoryName || 'Macro balance') + '</div>' +
+                    '<h3>' + food.name + '</h3>' +
+                    '<div class="nutrition">' +
+                    '<span><b>' + (food.protein || 0) + 'g</b>&#272;&#7841;m</span>' +
+                    '<span><b>' + (food.carbs || 0) + 'g</b>Carb</span>' +
+                    '<span><b>' + (food.fat || 0) + 'g</b>B&eacute;o</span>' +
+                    '<span><b>' + (food.calories || 0) + '</b>Kcal</span>' +
+                    '</div>' +
+                    '<div class="recommendation-card-footer"><div class="price">' + Number(food.price || 0).toLocaleString('vi-VN') + ' &#273;</div>' +
+                    '<div class="recommendation-card-actions">' +
+                    '<a href="food-detail.html?id=' + food.id + '" class="nb-btn-ghost">Chi ti&#7871;t</a>' +
+                    '<button onclick="addToCart(' + food.id + ', \'' + String(food.name).replace(/'/g, "\\'") +
+                    '\', ' + (food.price || 0) + ')" class="nb-btn-pill-primary"><i class="fa-solid fa-plus"></i></button>' +
+                    '</div></div></div></article>';
+            }).join('');
+        }
+
+        async function loadRecommendations() {
+            try {
+                renderRecommendations(await apiFetch('/Foods'));
+            } catch (error) {
+                document.getElementById('recommendation-grid').innerHTML =
+                    '<div class="empty-state" style="color:red">Kh&ocirc;ng th&#7875; t&#7843;i danh s&aacute;ch m&oacute;n &#259;n.</div>';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', loadRecommendations);
+    </script>
+</body>
+</html>
+"@;
+
     "meal-plans.html" = @"
 <!DOCTYPE html>
 <html lang="vi">
