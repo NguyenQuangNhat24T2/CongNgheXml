@@ -1,13 +1,14 @@
-using GrowViet.Models;
+using NutriViet_XML.Models;
+using NutriViet_XML.Helpers;
 using Microsoft.EntityFrameworkCore;
 using System.Linq;
 using System;
 
-namespace GrowViet.Data
+namespace NutriViet_XML.Data
 {
     public static class DbInitializer
     {
-        public static void Initialize(GrowVietDbContext context)
+        public static void Initialize(NutriViet_XMLDbContext context)
         {
             context.Database.Migrate();
 
@@ -64,7 +65,7 @@ namespace GrowViet.Data
             context.SaveChanges();
 
             // 2. Users
-            if (!context.Users.Any(u => u.Email == "khachhang@nutribite.vn" || u.Email == "khachhang@growviet.com"))
+            if (!context.Users.Any(u => u.Email == "khachhang@nutribite.vn" || u.Email == "khachhang@nutriviet_xml.com"))
             {
                 var users = new[]
                 {
@@ -122,7 +123,7 @@ namespace GrowViet.Data
                 if (!u.PasswordHash.StartsWith("$2a$") && !u.PasswordHash.StartsWith("$2b$") && !u.PasswordHash.StartsWith("$2y$"))
                 {
                     // Fallback to a default password if we don't know it, but for admin we know it's Admin@123
-                    string rawPass = u.Email == "admin@growviet.com" ? "Admin@123" : "KhachHang@123";
+                    string rawPass = u.Email == "admin@nutriviet_xml.com" ? "Admin@123" : "KhachHang@123";
                     u.PasswordHash = BCrypt.Net.BCrypt.HashPassword(rawPass);
                     hashUpdated = true;
                 }
@@ -132,8 +133,8 @@ namespace GrowViet.Data
             // 3. Restaurants & Tables
             if (!context.Restaurants.Any())
             {
-                var r1 = new Restaurant { Name = "GrowViet Đà Nẵng - Hải Châu", Address = "123 Lê Lợi, Hải Châu, Đà Nẵng", Phone = "0236111111" };
-                var r2 = new Restaurant { Name = "GrowViet Đà Nẵng - Sơn Trà", Address = "456 Ngô Quyền, Sơn Trà, Đà Nẵng", Phone = "0236222222" };
+                var r1 = new Restaurant { Name = "NutriViet_XML Đà Nẵng - Hải Châu", Address = "123 Lê Lợi, Hải Châu, Đà Nẵng", Phone = "0236111111" };
+                var r2 = new Restaurant { Name = "NutriViet_XML Đà Nẵng - Sơn Trà", Address = "456 Ngô Quyền, Sơn Trà, Đà Nẵng", Phone = "0236222222" };
                 context.Restaurants.AddRange(r1, r2);
                 context.SaveChanges();
 
@@ -244,7 +245,7 @@ namespace GrowViet.Data
                 foreach(var f in foods) {
                     if (!context.Foods.Any(x => x.Name == f.Name)) {
                         f.Description = "Món ăn dinh dưỡng cao cấp";
-                        f.ImageUrl = "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=60";
+                        f.ImageUrl = FoodImageCatalog.GetImageUrl(f.Name);
                         f.Ingredients = "Nguyên liệu tươi sạch, rau củ hữu cơ";
                         f.Allergens = "Không có";
                         f.IsAvailable = true;
@@ -253,6 +254,24 @@ namespace GrowViet.Data
                 }
                 context.SaveChanges();
             }
+
+            var seededFoods = context.Foods
+                .Where(food => FoodImageCatalog.HasImage(food.Name))
+                .ToList();
+            var imageCount = seededFoods
+                .Select(food => food.ImageUrl)
+                .Where(imageUrl => !string.IsNullOrWhiteSpace(imageUrl))
+                .Distinct(StringComparer.OrdinalIgnoreCase)
+                .Count();
+
+            foreach (var food in seededFoods)
+            {
+                if (imageCount <= 1 || FoodImageCatalog.IsGenericImage(food.ImageUrl))
+                {
+                    food.ImageUrl = FoodImageCatalog.GetImageUrl(food.Name);
+                }
+            }
+            context.SaveChanges();
 
             // 7. MealPlans & MealPlanFoods
             if (!context.MealPlans.Any())

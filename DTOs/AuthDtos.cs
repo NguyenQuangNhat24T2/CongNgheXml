@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class RegisterDto
     {

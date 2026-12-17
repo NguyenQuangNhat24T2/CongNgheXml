@@ -1,19 +1,20 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
+using NutriViet_XML.Helpers;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class FoodsController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
 
-        public FoodsController(GrowVietDbContext context)
+        public FoodsController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }
@@ -24,7 +25,8 @@ namespace GrowViet.Controllers
             var foods = await _context.Foods.Select(f => new FoodDto
             {
                 Id = f.Id, CategoryId = f.CategoryId, Name = f.Name, Price = f.Price,
-                Calories = f.Calories, IsAvailable = f.IsAvailable, ImageUrl = f.ImageUrl,
+                Calories = f.Calories, IsAvailable = f.IsAvailable,
+                ImageUrl = FoodImageCatalog.HasImage(f.Name) ? FoodImageCatalog.GetImageUrl(f.Name) : f.ImageUrl,
                 Protein = f.Protein, Carbs = f.Carbs, Fat = f.Fat, CategoryName = f.Category.Name
             }).ToListAsync();
             return Ok(foods);
@@ -37,14 +39,12 @@ namespace GrowViet.Controllers
             if (f == null) return NotFound();
             return Ok(new FoodDto {
                 Id = f.Id, CategoryId = f.CategoryId, Name = f.Name, Price = f.Price,
-                Calories = f.Calories, IsAvailable = f.IsAvailable, ImageUrl = f.ImageUrl,
+                Calories = f.Calories, IsAvailable = f.IsAvailable,
+                ImageUrl = FoodImageCatalog.HasImage(f.Name) ? FoodImageCatalog.GetImageUrl(f.Name) : f.ImageUrl,
                 Description = f.Description, Protein = f.Protein, Carbs = f.Carbs,
                 Fat = f.Fat, Ingredients = f.Ingredients, Allergens = f.Allergens
             });
         }
-
-        private const string DefaultFoodImageUrl =
-            "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80";
 
         [HttpPost]
         [Authorize(Roles = "Admin,Manager")]
@@ -57,7 +57,7 @@ namespace GrowViet.Controllers
                 Price = dto.Price,
                 Calories = dto.Calories,
                 IsAvailable = dto.IsAvailable,
-                ImageUrl = string.IsNullOrWhiteSpace(dto.ImageUrl) ? DefaultFoodImageUrl : dto.ImageUrl.Trim(),
+                ImageUrl = string.IsNullOrWhiteSpace(dto.ImageUrl) ? FoodImageCatalog.GetImageUrl(dto.Name) : dto.ImageUrl.Trim(),
                 Description = string.IsNullOrWhiteSpace(dto.Description) ? "Món ăn EatClean dinh dưỡng NutriBite" : dto.Description.Trim(),
                 Protein = dto.Protein,
                 Carbs = dto.Carbs,
@@ -81,7 +81,7 @@ namespace GrowViet.Controllers
             f.Price = dto.Price;
             f.Calories = dto.Calories;
             f.IsAvailable = dto.IsAvailable;
-            f.ImageUrl = string.IsNullOrWhiteSpace(dto.ImageUrl) ? DefaultFoodImageUrl : dto.ImageUrl.Trim();
+            f.ImageUrl = string.IsNullOrWhiteSpace(dto.ImageUrl) ? FoodImageCatalog.GetImageUrl(dto.Name) : dto.ImageUrl.Trim();
             f.Description = string.IsNullOrWhiteSpace(dto.Description) ? "Món ăn EatClean dinh dưỡng NutriBite" : dto.Description.Trim();
             f.Protein = dto.Protein;
             f.Carbs = dto.Carbs;

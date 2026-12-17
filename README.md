@@ -1,4 +1,4 @@
-# GrowViet setup
+# NutriViet_XML setup
 
 Before running the application, configure the SQL Server connection for the
 current laptop. The application reads the `DefaultConnection` value from

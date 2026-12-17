@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [ApiController]
     [Route("[controller]")]

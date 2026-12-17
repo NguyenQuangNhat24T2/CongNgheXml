@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class NutritionGoal
     {

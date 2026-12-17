@@ -1,20 +1,20 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 using System.Security.Claims;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     [Authorize]
     public class ChatController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
-        public ChatController(GrowVietDbContext context)
+        private readonly NutriViet_XMLDbContext _context;
+        public ChatController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }

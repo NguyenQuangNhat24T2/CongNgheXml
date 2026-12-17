@@ -1,0 +1,6 @@
+@NutriViet_XML_HostAddress = http://localhost:5066
+
+GET {{NutriViet_XML_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

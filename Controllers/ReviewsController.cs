@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Helpers;
-using GrowViet.Models;
+using NutriViet_XML.Data;
+using NutriViet_XML.Helpers;
+using NutriViet_XML.Models;
 using System.Security.Claims;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     public class CreateReviewDto
     {
@@ -20,9 +20,9 @@ namespace GrowViet.Controllers
     [ApiController]
     public class ReviewsController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
 
-        public ReviewsController(GrowVietDbContext context)
+        public ReviewsController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }

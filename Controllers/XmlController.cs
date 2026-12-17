@@ -5,24 +5,22 @@ using System.Xml.Linq;
 using System.Xml.Schema;
 using System.Xml.XPath;
 using System.Xml.Xsl;
-using GrowViet.Data;
-using GrowViet.Models;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.Helpers;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/xml")]
     [ApiController]
     public class XmlController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
         private readonly IWebHostEnvironment _env;
 
-        private const string DefaultFoodImageUrl =
-            "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=60";
-
-        public XmlController(GrowVietDbContext context, IWebHostEnvironment env)
+        public XmlController(NutriViet_XMLDbContext context, IWebHostEnvironment env)
         {
             _context = context;
             _env = env;
@@ -363,7 +361,7 @@ namespace GrowViet.Controllers
                     Carbs = carbs,
                     Fat = fat,
                     Description = string.IsNullOrWhiteSpace(moTa) ? "Món ăn dinh dưỡng nhập từ XML" : moTa,
-                    ImageUrl = DefaultFoodImageUrl,
+                    ImageUrl = FoodImageCatalog.GetImageUrl(tenMon),
                     Ingredients = "Nguyên liệu tươi sạch, chuẩn EatClean",
                     Allergens = "Không có",
                     IsAvailable = true,

@@ -4,7 +4,7 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Thực đơn - GrowViet</title>
+    <title>Thực đơn - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
@@ -14,7 +14,7 @@ $files = @{
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -119,7 +119,7 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Chi tiết món - GrowViet</title>
+    <title>Chi tiết món - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
@@ -137,7 +137,7 @@ $files = @{
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -208,7 +208,7 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Hồ sơ Dinh dưỡng - GrowViet</title>
+    <title>Hồ sơ Dinh dưỡng - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
@@ -218,7 +218,7 @@ $files = @{
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -515,13 +515,13 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Gói ăn - GrowViet</title>
+    <title>Gói ăn - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -579,7 +579,7 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Giỏ hàng - GrowViet</title>
+    <title>Giỏ hàng - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
@@ -591,7 +591,7 @@ $files = @{
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -665,13 +665,13 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Thanh toán - GrowViet</title>
+    <title>Thanh toán - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
     </header>
 
     <div class="form-container" style="max-width:600px;">
@@ -736,7 +736,7 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Đơn hàng của tôi - GrowViet</title>
+    <title>Đơn hàng của tôi - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
@@ -748,7 +748,7 @@ $files = @{
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -808,13 +808,13 @@ $files = @{
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Hồ sơ cá nhân - GrowViet</title>
+    <title>Hồ sơ cá nhân - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
         <div class="auth-buttons" id="auth-buttons"></div>
     </header>
 

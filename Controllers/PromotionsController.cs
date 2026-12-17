@@ -1,17 +1,17 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
+using NutriViet_XML.Data;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class PromotionsController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
 
-        public PromotionsController(GrowVietDbContext context)
+        public PromotionsController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }
