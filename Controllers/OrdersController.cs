@@ -220,8 +220,8 @@ namespace NutriViet_XML.Controllers
         public async Task<IActionResult> GetOrders()
         {
             var userIdStr = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            if (userIdStr == null) return Unauthorized(new { message = "Vui lòng đăng nhập lại." });
-            int userId = int.Parse(userIdStr);
+            if (!int.TryParse(userIdStr, out var userId))
+                return Unauthorized(new { message = "Vui lòng đăng nhập lại." });
             
             // Luôn include OrderDetails và Food, đồng thời loại trừ triệt để đơn hàng rỗng (TotalAmount <= 0 hoặc không có món)
             var orders = await _context.Orders
