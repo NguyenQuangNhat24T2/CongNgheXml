@@ -2,7 +2,7 @@ $dtos = @{
     "AuthDtos.cs" = @"
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class RegisterDto
     {
@@ -31,7 +31,7 @@ namespace GrowViet.DTOs
 }
 "@;
     "UserDto.cs" = @"
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class UserDto
     {
@@ -43,7 +43,7 @@ namespace GrowViet.DTOs
 }
 "@;
     "FoodCategoryDtos.cs" = @"
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class FoodCategoryDto
     {
@@ -59,7 +59,7 @@ namespace GrowViet.DTOs
 }
 "@;
     "FoodDtos.cs" = @"
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class FoodDto
     {
@@ -96,7 +96,7 @@ namespace GrowViet.DTOs
 "@;
     "MealPlanDtos.cs" = @"
 using System.Collections.Generic;
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class MealPlanDto
     {
@@ -127,7 +127,7 @@ namespace GrowViet.DTOs
 "@;
     "OrderDtos.cs" = @"
 using System.Collections.Generic;
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class OrderDto
     {

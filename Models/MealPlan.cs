@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class MealPlan
     {

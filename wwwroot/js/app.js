@@ -464,7 +464,9 @@ async function apiFetch(endpoint, method = 'GET', body = null) {
                 msg = raw || `Lỗi HTTP ${res.status}`;
             }
         } catch(e){}
-        throw new Error(msg);
+        const error = new Error(msg);
+        error.status = res.status;
+        throw error;
     }
     const text = await res.text();
     return text ? JSON.parse(text) : null;

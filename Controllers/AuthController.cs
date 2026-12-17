@@ -1,23 +1,23 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class AuthController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
         private readonly IConfiguration _config;
 
-        public AuthController(GrowVietDbContext context, IConfiguration config)
+        public AuthController(NutriViet_XMLDbContext context, IConfiguration config)
         {
             _context = context;
             _config = config;

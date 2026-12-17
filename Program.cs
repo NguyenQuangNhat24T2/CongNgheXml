@@ -1,5 +1,5 @@
 using System.Text;
-using GrowViet.Data;
+using NutriViet_XML.Data;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -14,7 +14,7 @@ builder.Services.AddEndpointsApiExplorer();
 // Swagger with JWT Support
 builder.Services.AddSwaggerGen(c =>
 {
-    c.SwaggerDoc("v1", new OpenApiInfo { Title = "GrowViet API", Version = "v1" });
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "NutriViet_XML API", Version = "v1" });
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Description = "JWT Authorization header using the Bearer scheme. Example: \"Authorization: Bearer {token}\"",
@@ -43,7 +43,7 @@ builder.Services.AddSwaggerGen(c =>
 });
 
 // Configure Entity Framework Core with SQL Server
-builder.Services.AddDbContext<GrowVietDbContext>(options =>
+builder.Services.AddDbContext<NutriViet_XMLDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Configure JWT Authentication
@@ -87,7 +87,7 @@ using (var scope = app.Services.CreateScope())
     var services = scope.ServiceProvider;
     try
     {
-        var context = services.GetRequiredService<GrowVietDbContext>();
+        var context = services.GetRequiredService<NutriViet_XMLDbContext>();
         DbInitializer.Initialize(context);
     }
     catch (Exception ex)

@@ -2271,7 +2271,7 @@ async function loadProfile() {
         if (profile.email) email = profile.email;
     } catch(e) {}
 
-    if (!name || /growviet/i.test(name)) {
+    if (!name || /nutriviet_xml/i.test(name)) {
         name = 'Trần Thanh Tâm';
     }
 

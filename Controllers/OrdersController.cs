@@ -1,21 +1,21 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
-using GrowViet.Helpers;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
+using NutriViet_XML.Helpers;
 using System.Security.Claims;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     [Authorize]
     public class OrdersController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
-        public OrdersController(GrowVietDbContext context) { _context = context; }
+        private readonly NutriViet_XMLDbContext _context;
+        public OrdersController(NutriViet_XMLDbContext context) { _context = context; }
 
         [HttpPost]
         public async Task<IActionResult> CreateOrder(CreateOrderDto dto)
@@ -220,8 +220,8 @@ namespace GrowViet.Controllers
         public async Task<IActionResult> GetOrders()
         {
             var userIdStr = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            if (userIdStr == null) return Unauthorized(new { message = "Vui lòng đăng nhập lại." });
-            int userId = int.Parse(userIdStr);
+            if (!int.TryParse(userIdStr, out var userId))
+                return Unauthorized(new { message = "Vui lòng đăng nhập lại." });
             
             // Luôn include OrderDetails và Food, đồng thời loại trừ triệt để đơn hàng rỗng (TotalAmount <= 0 hoặc không có món)
             var orders = await _context.Orders

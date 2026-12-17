@@ -3310,7 +3310,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="js/app.js?v=4.0"></script>
+    <script src="js/app.js?v=4.1"></script>
     <script>
         const DEFAULT_FOOD_IMG = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80';
         let currentUserProfile = null;
@@ -3707,6 +3707,11 @@
                 renderOverviewPlan();
             } catch (err) {
                 console.error("Lỗi tải thông tin cá nhân:", err);
+                if (err.status === 401 || err.status === 403) {
+                    localStorage.removeItem('gw_token');
+                    localStorage.removeItem('token');
+                    window.location.href = 'login.html?redirect=profile.html';
+                }
             }
         }
 
@@ -3781,12 +3786,21 @@
                 renderOrders();
             } catch (err) {
                 console.error("Lỗi lấy danh sách đơn:", err);
+                if (err.status === 401 || err.status === 403) {
+                    localStorage.removeItem('gw_token');
+                    localStorage.removeItem('token');
+                    window.location.href = 'login.html?redirect=profile.html%3Ftab%3Dorders';
+                    return;
+                }
                 if (container) {
+                    const message = err.status === 401 || err.status === 403
+                        ? 'Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.'
+                        : (err.message || 'Vui lòng kiểm tra lại kết nối hoặc thử lại sau.');
                     container.innerHTML = `
                         <div class="nb-empty-orders">
                             <span class="nb-empty-icon">⚠️</span>
                             <h3>Không thể tải danh sách đơn hàng</h3>
-                            <p>${escapeHtml(err.message || 'Vui lòng kiểm tra lại kết nối hoặc thử lại sau.')}</p>
+                            <p>${escapeHtml(message)}</p>
                             <button type="button" class="nb-btn-reorder" onclick="fetchOrders()">
                                 <i class="fa-solid fa-rotate-right"></i> Thử lại
                             </button>
@@ -4644,8 +4658,15 @@
                 const initial = (fullName[0] || 'N').toUpperCase();
                 document.getElementById('sidebar-avatar').innerText = initial;
 
+                await loadUserData();
                 showToast('Hồ sơ đã được lưu thành công vào CSDL!', 'success');
             } catch (err) {
+                if (err.status === 401 || err.status === 403) {
+                    localStorage.removeItem('gw_token');
+                    localStorage.removeItem('token');
+                    window.location.href = 'login.html?redirect=profile.html%3Ftab%3Dsettings';
+                    return;
+                }
                 showToast(err.message || 'Lỗi cập nhật hồ sơ!', 'error');
             } finally {
                 btn.disabled = false;

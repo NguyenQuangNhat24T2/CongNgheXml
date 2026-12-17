@@ -1,4 +1,4 @@
-namespace GrowViet
+namespace NutriViet_XML
 {
     public class WeatherForecast
     {

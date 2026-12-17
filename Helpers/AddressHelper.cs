@@ -2,9 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
-using GrowViet.Models;
+using NutriViet_XML.Models;
 
-namespace GrowViet.Helpers
+namespace NutriViet_XML.Helpers
 {
     public static class AddressHelper
     {

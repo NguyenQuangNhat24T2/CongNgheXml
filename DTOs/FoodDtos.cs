@@ -1,4 +1,4 @@
-namespace GrowViet.DTOs
+namespace NutriViet_XML.DTOs
 {
     public class FoodDto
     {

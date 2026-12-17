@@ -2,24 +2,24 @@ $controllers = @{
     "AuthController.cs" = @"
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class AuthController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
         private readonly IConfiguration _config;
 
-        public AuthController(GrowVietDbContext context, IConfiguration config)
+        public AuthController(NutriViet_XMLDbContext context, IConfiguration config)
         {
             _context = context;
             _config = config;
@@ -96,19 +96,19 @@ namespace GrowViet.Controllers
     "CategoriesController.cs" = @"
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class CategoriesController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
 
-        public CategoriesController(GrowVietDbContext context)
+        public CategoriesController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }
@@ -163,19 +163,19 @@ namespace GrowViet.Controllers
     "FoodsController.cs" = @"
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class FoodsController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
 
-        public FoodsController(GrowVietDbContext context)
+        public FoodsController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }
@@ -247,18 +247,18 @@ namespace GrowViet.Controllers
     "MealPlansController.cs" = @"
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class MealPlansController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
-        public MealPlansController(GrowVietDbContext context) { _context = context; }
+        private readonly NutriViet_XMLDbContext _context;
+        public MealPlansController(NutriViet_XMLDbContext context) { _context = context; }
 
         [HttpGet]
         public async Task<IActionResult> GetMealPlans()
@@ -297,20 +297,20 @@ namespace GrowViet.Controllers
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.DTOs;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.DTOs;
 using System.Security.Claims;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     [Authorize]
     public class OrdersController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
-        public OrdersController(GrowVietDbContext context) { _context = context; }
+        private readonly NutriViet_XMLDbContext _context;
+        public OrdersController(NutriViet_XMLDbContext context) { _context = context; }
 
         [HttpPost]
         public async Task<IActionResult> CreateOrder(CreateOrderDto dto)
