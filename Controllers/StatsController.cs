@@ -1,19 +1,19 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Helpers;
+using NutriViet_XML.Data;
+using NutriViet_XML.Helpers;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     [Authorize(Roles = "Admin,Manager")]
     public class StatsController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
+        private readonly NutriViet_XMLDbContext _context;
 
-        public StatsController(GrowVietDbContext context)
+        public StatsController(NutriViet_XMLDbContext context)
         {
             _context = context;
         }

@@ -1,6 +1,6 @@
 using System;
 
-namespace GrowViet.Helpers
+namespace NutriViet_XML.Helpers
 {
     public static class TimeHelper
     {

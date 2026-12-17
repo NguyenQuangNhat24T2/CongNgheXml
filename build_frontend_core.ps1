@@ -169,13 +169,13 @@ document.addEventListener('DOMContentLoaded', () => {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GrowViet - Suất ăn dinh dưỡng cá nhân hóa</title>
+    <title>NutriViet_XML - Suất ăn dinh dưỡng cá nhân hóa</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo">GrowViet</div>
+        <div class="logo">NutriViet_XML</div>
         <nav>
             <ul>
                 <li><a href="index.html">Trang chủ</a></li>
@@ -190,7 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <section class="hero">
         <div class="hero-content">
             <h1>Ăn đúng nhu cầu.<br>Sống đúng nhịp.</h1>
-            <p>GrowViet cung cấp suất ăn dinh dưỡng được cá nhân hóa theo mục tiêu và lịch sinh hoạt của bạn. Đảm bảo sức khỏe, tiết kiệm thời gian.</p>
+            <p>NutriViet_XML cung cấp suất ăn dinh dưỡng được cá nhân hóa theo mục tiêu và lịch sinh hoạt của bạn. Đảm bảo sức khỏe, tiết kiệm thời gian.</p>
             <div class="hero-buttons">
                 <a href="menu.html" class="btn btn-primary">Khám phá thực đơn</a>
                 <a href="nutrition.html" class="btn btn-outline">Thiết lập mục tiêu</a>
@@ -224,7 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
     </section>
 
     <footer>
-        <p>&copy; 2026 GrowViet. All rights reserved.</p>
+        <p>&copy; 2026 NutriViet_XML. All rights reserved.</p>
     </footer>
 
     <script src="js/app.js"></script>
@@ -237,13 +237,13 @@ document.addEventListener('DOMContentLoaded', () => {
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Đăng nhập - GrowViet</title>
+    <title>Đăng nhập - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
     </header>
     <div class="form-container">
         <h2>Đăng nhập</h2>
@@ -291,13 +291,13 @@ document.addEventListener('DOMContentLoaded', () => {
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Đăng ký - GrowViet</title>
+    <title>Đăng ký - NutriViet_XML</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo"><a href="index.html">GrowViet</a></div>
+        <div class="logo"><a href="index.html">NutriViet_XML</a></div>
     </header>
     <div class="form-container">
         <h2>Đăng ký</h2>

@@ -1,11 +1,11 @@
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Models;
+using NutriViet_XML.Models;
 
-namespace GrowViet.Data
+namespace NutriViet_XML.Data
 {
-    public class GrowVietDbContext : DbContext
+    public class NutriViet_XMLDbContext : DbContext
     {
-        public GrowVietDbContext(DbContextOptions<GrowVietDbContext> options) : base(options)
+        public NutriViet_XMLDbContext(DbContextOptions<NutriViet_XMLDbContext> options) : base(options)
         {
         }
 

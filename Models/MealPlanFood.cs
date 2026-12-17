@@ -1,4 +1,4 @@
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class MealPlanFood
     {

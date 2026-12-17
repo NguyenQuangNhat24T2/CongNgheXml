@@ -1,20 +1,20 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using GrowViet.Data;
-using GrowViet.Models;
-using GrowViet.Helpers;
+using NutriViet_XML.Data;
+using NutriViet_XML.Models;
+using NutriViet_XML.Helpers;
 using System.Security.Claims;
 
-namespace GrowViet.Controllers
+namespace NutriViet_XML.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     [Authorize(Roles = "DeliveryStaff,Admin,Manager")]
     public class DeliveryController : ControllerBase
     {
-        private readonly GrowVietDbContext _context;
-        public DeliveryController(GrowVietDbContext context) { _context = context; }
+        private readonly NutriViet_XMLDbContext _context;
+        public DeliveryController(NutriViet_XMLDbContext context) { _context = context; }
 
         [HttpGet("schedules")]
         public async Task<IActionResult> GetMySchedules([FromQuery] int? shipperId = null)

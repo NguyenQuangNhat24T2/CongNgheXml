@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace GrowViet.Migrations
+namespace NutriViet_XML.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration

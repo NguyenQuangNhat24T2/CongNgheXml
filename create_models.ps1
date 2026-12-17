@@ -3,7 +3,7 @@ $models = @{
 using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class NutritionProfile
     {
@@ -26,7 +26,7 @@ namespace GrowViet.Models
     "NutritionGoal.cs" = @"
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class NutritionGoal
     {
@@ -43,7 +43,7 @@ namespace GrowViet.Models
     "Address.cs" = @"
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Address
     {
@@ -63,7 +63,7 @@ namespace GrowViet.Models
 using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class DeliverySchedule
     {
@@ -84,7 +84,7 @@ using System;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Payment
     {
@@ -103,7 +103,7 @@ namespace GrowViet.Models
     "Restaurant.cs" = @"
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Restaurant
     {
@@ -118,7 +118,7 @@ namespace GrowViet.Models
     "Table.cs" = @"
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Table
     {
@@ -136,7 +136,7 @@ namespace GrowViet.Models
 using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class TableReservation
     {
@@ -158,7 +158,7 @@ using System;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Promotion
     {
@@ -178,7 +178,7 @@ namespace GrowViet.Models
 using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Notification
     {
@@ -196,7 +196,7 @@ namespace GrowViet.Models
     "Employee.cs" = @"
 using System.ComponentModel.DataAnnotations;
 
-namespace GrowViet.Models
+namespace NutriViet_XML.Models
 {
     public class Employee
     {
